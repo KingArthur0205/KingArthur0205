@@ -17,7 +17,7 @@ In September 2027, I’ll start my [M.S. in Artificial Intelligence and Innovati
 [EduCoder](https://aclanthology.org/2026.acl-demo.59/) · Stanford EduNLP · ACL 2026 System Demonstrations  
 I helped build an open-source tool for annotating classroom conversations. Concurrent editing cut annotation turnaround time by **60%**.
 
-[When does running an LLM in-house pay off?](https://arxiv.org/abs/2509.18101) · First author  
+[When does running an LLM in-house pay off?](https://arxiv.org/abs/2509.18101) · CMU · First author  
 We developed a framework for comparing the cost of hosting open-source models with commercial LLM subscriptions.
 
 [Item Response Warehouse (IRW)](https://itemresponsewarehouse.org/) · Stanford Domingue Psychometrics Lab · Behavior Research Methods 2025  
