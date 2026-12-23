@@ -8,9 +8,9 @@
   <a href="https://scholar.google.com/citations?user=wWtsZNwAAAAJ&amp;hl=en">Google Scholar ↗</a>
 </p>
 
-I’m Arthur, an **AI Engineer at Linden.ai**. I mainly work on AI Agents and AI Infra that aim to make the world a better place.
+I’m Arthur, an **AI Engineer currenting working at [Linden.ai](https://www.matterassurance.com/)**. I mainly work on AI Agents and AI Infra that aim to make the world a better place.
 
-In September 2027, I’ll start my [M.S. in Artificial Intelligence and Innovation](https://msaii.cs.cmu.edu/) at **Carnegie Mellon University**. Previously, I obtained my Bachelor's degree in Electronics and Computer Science with First Class Honours at the University of Edinburgh. I also worked as a software development and research assistant at [Stanford EduNLP](https://edunlp.stanford.edu/) and at Stanford Domingue Psychometrics Lab.
+In September 2027, I’ll start my [M.S. in Artificial Intelligence and Innovation]([https://msaii.cs.cmu.edu/](https://lti.cmu.edu/academics/masters-programs/msaii)) at **Carnegie Mellon University**. Previously, I obtained my Bachelor's degree in Electronics and Computer Science with First Class Honours at the University of Edinburgh. I also worked as a software development and research assistant at [Stanford EduNLP](https://edunlp.stanford.edu/) and at Stanford Domingue Psychometrics Lab.
 
 ## Selected research
 
