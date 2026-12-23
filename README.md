@@ -48,17 +48,6 @@ Co-developed EduCoder for classroom transcript annotation and deployed a model t
 
 </details>
 
-## Selected projects
-
-**Multi-session agent serving**  
-I use vLLM to run many agent sessions in parallel. To avoid reprocessing long conversations, the system favors workers that already have the relevant context cached.
-
-**Multimodal document RAG**  
-My retrieval system uses page layout to find related text, tables, and figures together. This helps answer questions where the numbers are in a table and the explanation is in the surrounding text.
-
-**Self-improving tool-use agent**  
-The agent reviews its past runs to pinpoint where tool use went wrong. It groups recurring mistakes and revises its own instructions to avoid repeating them.
-
 ## Selected research
 
 [EduCoder](https://aclanthology.org/2026.acl-demo.59/) · Stanford EduNLP · ACL 2026 System Demonstrations  
