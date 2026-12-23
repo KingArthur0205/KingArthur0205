@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="984" viewBox="0 0 940 984" role="img" aria-labelledby="label description">
+<title id="label">Arthur Pan · Work experience</title>
+<desc id="description">Linden.ai — AI Engineer (Oct 2026 – Present). Built hybrid search for an AI audit assistant. The evidence hit rate rose from 69% to 89%, and query time fell from about 153 seconds to 5.8 seconds. Transnode.ai — AI Engineer Intern (Jun 2026 – Sep 2026). Combined Document AI and Gemini to verify identity documents. The system automatically cleared 71% of submissions and cut false rejections by 30%. GBase General Technology — Software Development Engineer Intern (Feb 2026 – May 2026). Built 13 RESTful APIs for customer support and tested an Oracle-to-PostgreSQL migration covering about 200 tables and 50 stored procedures. Sserly Software — Software Development Engineer Intern (Oct 2025 – Jan 2026). Built search, booking, and Stripe payments for TutorMesh. Added safeguards to prevent double bookings and duplicate charges when requests were retried. Stanford University · IDEAL Lab — Software Development &amp; Research Assistant (Sep 2024 – Apr 2025). Built a Socratic tutor with five specialized agents. It routed questions between a fine-tuned Qwen model and a commercial model based on task complexity. Stanford University · EduNLP Lab — Software Development &amp; Research Assistant (Aug 2024 – May 2025). Co-developed EduCoder for classroom transcript annotation and deployed a model to predict whether teachers would build on students’ ideas.</desc>
+<defs>
+<linearGradient id="track" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#606cff"/><stop offset=".46" stop-color="#a682eb"/><stop offset="1" stop-color="#1ebac0"/></linearGradient>
+<linearGradient id="margin"><stop stop-color="#192447"/><stop offset="1" stop-color="#0d1423"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#a2b4ff" opacity=".16"/></pattern>
+<clipPath id="edge"><rect width="940" height="984" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="940" height="984" fill="#0d1423"/>
+<rect width="216" height="984" fill="url(#margin)"/>
+<rect width="98" height="984" fill="url(#dots)"/>
+<rect x="55.5" y="46" width="3" height="815" rx="1.5" fill="url(#track)" opacity=".68"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(0 46)">
+
+<circle cx="57" cy="0" r="31" fill="#0d1423" stroke="#a2b4ff" stroke-width="1.5" stroke-opacity=".25"/>
+<circle cx="57" cy="0" r="26" fill="#a2b4ff" fill-opacity="1"/>
+<g transform="translate(43.8 -13.2) scale(1.1)" fill="none" stroke="#0d1423" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M8 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8M7 9h3M7 13h2M15 2q.9 5.3 6 6-5.1.7-6 6-.8-5.3-6-6 5.2-.7 6-6Z"/><circle cx="16.5" cy="17" r="3.3"/><path d="m19 19.5 3 3"/></g>
+<text x="112" y="7" font-weight="700" font-size="26" letter-spacing="-.65" fill="#f0f5ff">Linden.ai</text>
+<text x="905" y="5" text-anchor="end" font-size="18.5" fill="#a2b4ff" font-weight="700">Oct 2026 – Present</text>
+<text x="112" y="36" font-size="19" font-weight="700" fill="#a2b4ff">AI Engineer</text>
+<text x="112" y="69" font-size="20.5" fill="#c0cce1">Built hybrid search for an AI audit assistant. The evidence hit rate rose from</text>
+<text x="112" y="96" font-size="20.5" fill="#c0cce1"><tspan font-weight="700" fill="#f0f5ff">69% to 89%</tspan>, and query time fell from about 153 seconds to <tspan font-weight="700" fill="#f0f5ff">5.8 seconds</tspan>.</text>
+</g>
+<g transform="translate(0 209)">
+<path d="M112 -41H905" stroke="#27354d"/>
+<circle cx="57" cy="0" r="31" fill="#0d1423" stroke="#b3acff" stroke-width="1.5" stroke-opacity=".25"/>
+<circle cx="57" cy="0" r="26" fill="#b3acff" fill-opacity=".105"/>
+<g transform="translate(43.8 -13.2) scale(1.1)" fill="none" stroke="#b3acff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><rect x="1" y="4" width="22" height="16" rx="3"/><circle cx="8" cy="10" r="2.2"/><path d="M4.4 16a3.9 3.9 0 0 1 7.3 0M14 12l2 2 4-4"/></g>
+<text x="112" y="7" font-weight="700" font-size="26" letter-spacing="-.65" fill="#f0f5ff">Transnode.ai</text>
+<text x="905" y="5" text-anchor="end" font-size="18.5" fill="#aab9d3" font-weight="400">Jun 2026 – Sep 2026</text>
+<text x="112" y="36" font-size="19" font-weight="700" fill="#b3acff">AI Engineer Intern</text>
+<text x="112" y="69" font-size="20.5" fill="#c0cce1">Combined Document AI and Gemini to verify identity documents. The system</text>
+<text x="112" y="96" font-size="20.5" fill="#c0cce1">automatically cleared <tspan font-weight="700" fill="#f0f5ff">71% of submissions</tspan> and cut false rejections by <tspan font-weight="700" fill="#f0f5ff">30%</tspan>.</text>
+</g>
+<g transform="translate(0 372)">
+<path d="M112 -41H905" stroke="#27354d"/>
+<circle cx="57" cy="0" r="31" fill="#0d1423" stroke="#c3a1ff" stroke-width="1.5" stroke-opacity=".25"/>
+<circle cx="57" cy="0" r="26" fill="#c3a1ff" fill-opacity=".105"/>
+<g transform="translate(43.8 -13.2) scale(1.1)" fill="none" stroke="#c3a1ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><ellipse cx="12" cy="5" rx="9" ry="3.3"/><path d="M3 5v14c0 4.3 18 4.3 18 0V5M3 12c0 4.3 18 4.3 18 0"/></g>
+<text x="112" y="7" font-weight="700" font-size="26" letter-spacing="-.65" fill="#f0f5ff">GBase General Technology</text>
+<text x="905" y="5" text-anchor="end" font-size="18.5" fill="#aab9d3" font-weight="400">Feb 2026 – May 2026</text>
+<text x="112" y="36" font-size="19" font-weight="700" fill="#c3a1ff">Software Development Engineer Intern</text>
+<text x="112" y="69" font-size="20.5" fill="#c0cce1">Built <tspan font-weight="700" fill="#f0f5ff">13 RESTful APIs</tspan> for customer support and tested an Oracle-to-PostgreSQL</text>
+<text x="112" y="96" font-size="20.5" fill="#c0cce1">migration covering about <tspan font-weight="700" fill="#f0f5ff">200 tables</tspan> and 50 stored procedures.</text>
+</g>
+<g transform="translate(0 535)">
+<path d="M112 -41H905" stroke="#27354d"/>
+<circle cx="57" cy="0" r="31" fill="#0d1423" stroke="#aaaefe" stroke-width="1.5" stroke-opacity=".25"/>
+<circle cx="57" cy="0" r="26" fill="#aaaefe" fill-opacity=".105"/>
+<g transform="translate(43.8 -13.2) scale(1.1)" fill="none" stroke="#aaaefe" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><rect x="2.5" y="4" width="19" height="17.5" rx="3"/><path d="M7 2v5M17 2v5M2.5 9.5h19M8 15l2.5 2.5 5-5"/></g>
+<text x="112" y="7" font-weight="700" font-size="26" letter-spacing="-.65" fill="#f0f5ff">Sserly Software</text>
+<text x="905" y="5" text-anchor="end" font-size="18.5" fill="#aab9d3" font-weight="400">Oct 2025 – Jan 2026</text>
+<text x="112" y="36" font-size="19" font-weight="700" fill="#aaaefe">Software Development Engineer Intern</text>
+<text x="112" y="69" font-size="20.5" fill="#c0cce1">Built search, booking, and Stripe payments for <tspan font-weight="700" fill="#f0f5ff">TutorMesh</tspan>. Added safeguards</text>
+<text x="112" y="96" font-size="20.5" fill="#c0cce1">to prevent double bookings and duplicate charges when requests were retried.</text>
+</g>
+<g transform="translate(0 698)">
+<path d="M112 -41H905" stroke="#27354d"/>
+<circle cx="57" cy="0" r="31" fill="#0d1423" stroke="#81bcff" stroke-width="1.5" stroke-opacity=".25"/>
+<circle cx="57" cy="0" r="26" fill="#81bcff" fill-opacity=".105"/>
+<g transform="translate(43.8 -13.2) scale(1.1)" fill="none" stroke="#81bcff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M12 3a3 3 0 1 1 0 6 3 3 0 1 1 0-6ZM5 15a3 3 0 1 1 0 6 3 3 0 1 1 0-6ZM19 15a3 3 0 1 1 0 6 3 3 0 1 1 0-6ZM12 9v3H5v3M12 12h7v3"/></g>
+<text x="112" y="7" font-weight="700" font-size="26" letter-spacing="-.65" fill="#f0f5ff">Stanford University · IDEAL Lab</text>
+<text x="905" y="5" text-anchor="end" font-size="18.5" fill="#aab9d3" font-weight="400">Sep 2024 – Apr 2025</text>
+<text x="112" y="36" font-size="19" font-weight="700" fill="#81bcff">Software Development &amp; Research Assistant</text>
+<text x="112" y="69" font-size="20.5" fill="#c0cce1">Built a Socratic tutor with <tspan font-weight="700" fill="#f0f5ff">five specialized agents</tspan>. It routed questions between</text>
+<text x="112" y="96" font-size="20.5" fill="#c0cce1">a fine-tuned Qwen model and a commercial model based on task complexity.</text>
+</g>
+<g transform="translate(0 861)">
+<path d="M112 -41H905" stroke="#27354d"/>
+<circle cx="57" cy="0" r="31" fill="#0d1423" stroke="#55d7dc" stroke-width="1.5" stroke-opacity=".25"/>
+<circle cx="57" cy="0" r="26" fill="#55d7dc" fill-opacity=".105"/>
+<g transform="translate(43.8 -13.2) scale(1.1)" fill="none" stroke="#55d7dc" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"><path d="M3 6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v10a2.5 2.5 0 0 1-2.5 2.5H11L5 22v-3.5a2 2 0 0 1-2-2ZM7 8h10M7 13h6"/></g>
+<text x="112" y="7" font-weight="700" font-size="26" letter-spacing="-.65" fill="#f0f5ff">Stanford University · EduNLP Lab</text>
+<text x="905" y="5" text-anchor="end" font-size="18.5" fill="#aab9d3" font-weight="400">Aug 2024 – May 2025</text>
+<text x="112" y="36" font-size="19" font-weight="700" fill="#55d7dc">Software Development &amp; Research Assistant</text>
+<text x="112" y="69" font-size="20.5" fill="#c0cce1">Co-developed <tspan font-weight="700" fill="#f0f5ff">EduCoder</tspan> for classroom transcript annotation and deployed a</text>
+<text x="112" y="96" font-size="20.5" fill="#c0cce1">model to predict whether teachers would build on students’ ideas.</text>
+</g></g></g></svg>
